@@ -1,3 +1,5 @@
 Welcome to the vscode-gemstone wiki!
 
-[libraries](libraries)
+### Topics
+* [libraries](libraries)
+* [workspace](workspace)
