@@ -4,7 +4,7 @@ The traditional Smalltalk IDE has a text editor where the item being edited is e
 I think our initial approach will be to use Topaz file format in VSCode. (Tonel is not yet supported on GemStone.)
 
 ### Storage
-Should we actually store files in the file system? This would make it easy to use other tools (search, Git, etc.). Or should we use a FileSystemProvider?
+Should we actually store files in the file system? This would make it easy to use other tools (search, Git, etc.). Initially we will use a FileSystemProvider to give a way to access a "file" stored in GemStone.
 
 ### Workspace
 The traditional Smalltalk IDE has a workspace that can be saved as a file. We support executing code in any text file, so don't have to build a separate view.
