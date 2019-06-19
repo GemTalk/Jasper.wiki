@@ -1,0 +1,3 @@
+The traditional Smalltalk IDE has a text editor where the item being edited is either a class definition or a method definition. In the context of VSCode should we preserve that model (and navigate to each method as if it is a file in the class directory)? Alternatively, should we go to a file-based model where we have one file per class and use the "Outline" feature to navigate between methods? 
+
+I think our initial approach will be to use Topaz file format in VSCode. (Tonel is not yet supported on GemStone.)
