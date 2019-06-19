@@ -1,5 +1,5 @@
 ### Topics
-* [Code Editor](editor)
+* [Files](files)
 * [Libraries](libraries)
 * [Storage](storage)
 * [Workspace](workspace)
