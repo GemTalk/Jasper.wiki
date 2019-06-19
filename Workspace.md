@@ -6,7 +6,7 @@ When you open one or more *files* most VSCode features are available, but it doe
 ### Folder
 In addition to opening files, VSCode can open a *folder* and allows the user to perform various file management operations (add, delete, move, copy, rename, etc.). VSCode provides a tree view that can be used to navigate the file hierarchy. 
 
-A folder is an *implicit* **workspace** (see below) and you can configure the IDE with local settings. These settings are saved in `./.vscode/settings.json and when the folder is reopened, the settings will be reapplied. 
+A folder is an *implicit* **workspace** (see below) and you can configure the IDE with local settings. These settings are saved in `./.vscode/settings.json` and when the folder is reopened, the settings will be reapplied. 
 
 ### Workspace
 
