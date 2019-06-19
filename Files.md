@@ -5,3 +5,6 @@ I think our initial approach will be to use Topaz file format in VSCode. (Tonel 
 
 ### Storage
 Should we actually store files in the file system? This would make it easy to use other tools (search, Git, etc.). Or should we use a FileSystemProvider?
+
+### Workspace
+The traditional Smalltalk IDE has a workspace that can be saved as a file. We support executing code in any text file, so don't have to build a separate view.
